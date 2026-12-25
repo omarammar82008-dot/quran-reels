@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omarammar82008-dot.github.io/quran-reels/sitemap.xml
